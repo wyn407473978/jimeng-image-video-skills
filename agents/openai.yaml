@@ -1,0 +1,6 @@
+interface:
+  display_name: "Jimeng Image/Video"
+  short_description: "Call Jimeng AI image and video generation APIs"
+  default_prompt: "Use $jimeng-image-video to generate an image or video with Jimeng AI."
+policy:
+  allow_implicit_invocation: true
